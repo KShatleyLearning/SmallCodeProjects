@@ -1,0 +1,74 @@
+
+:root {
+    --White: hsl(0, 0%, 100%);
+    --Slate300: hsl(212, 45%, 89%);
+    --Slate500: hsl(216, 15%, 48%);
+    --Slate900: hsl(218, 44%, 22%);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--Slate300);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+width: 20rem;
+height: auto;
+background-color: white;
+align-content: center;
+text-align: center;
+border-radius: 1rem;
+display: flex;
+flex-direction: column;
+box-shadow: 0 8px 8px -6px rgba(0, 0, 0, 0.25);
+padding: 1rem;
+line-height: 1.4;
+}
+
+h1 {
+ color:  hsl(218, 44%, 22%);
+ font-size: 22px;
+ line-height: 120%;
+ padding-right: 16px;
+ padding-left: 16px;
+ font-family: "Outfit", sans-serif;
+ font-optical-sizing: auto;
+ font-weight: 700;
+ font-style: normal;
+ padding: 0.5rem;
+}
+
+p {
+font-size: 15px;
+color: hsl(216, 15%, 48%);
+padding-left: 16px;
+padding-right: 16px;
+padding-bottom: 10px;
+line-height: 160%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; 
+    align-self: center;
+    border-radius: 1rem;
+}
+
+footer {
+    position: absolute;
+    bottom: 1rem; 
+}
